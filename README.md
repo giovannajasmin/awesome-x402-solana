@@ -23,6 +23,7 @@
 - [Directories & Explorers](#directories--explorers)
 - [Testing & Security](#testing--security)
 - [Guides & Tutorials](#guides--tutorials)
+- [Related Protocols](#related-protocols)
 - [Related Lists](#related-lists)
 - [FAQ](#faq)
 - [Contributing](#contributing)
@@ -115,6 +116,7 @@ A facilitator verifies payments and submits them to Solana. Pick a managed one o
 
 ## AI & LLM Payments
 
+- [milo](https://app.andmilo.com/?code=@trump): AI trading agent on Solana whose API charges other agents per request via x402 (0.25 USDC or 0.01 SOL per extra message today; Pro/Ultra model tiers in USDC planned). [x402 docs](https://docs.andmilo.com/x402).
 - [BlockRunAI/ClawRouter](https://github.com/BlockRunAI/ClawRouter): agent-native LLM router: every frontier model behind one wallet.
 - [vybenetwork/x402-client](https://github.com/vybenetwork/x402-client): pay-per-call USDC client for Vybe's Solana data API.
 - Want to sell access to open models? Put an x402 paywall in front of a hosted model API such as [Novita AI](https://novita.ai/?ref=nge4ndi&utm_source=affiliate) and charge per request.
@@ -146,6 +148,13 @@ A facilitator verifies payments and submits them to Solana. Pick a managed one o
 - [Build an Autonomous AI Agent That Pays for Its Own Compute](https://www.proxies.sx/blog/autonomous-ai-agent-pays-own-compute-x402-tutorial) (proxies.sx)
 - [Solana Smart Wallet Payments with x402](https://relai.fi/blog/solana-smart-wallet-payments-x402) (RelAI)
 - [utkarshiniarora/x402-bot](https://github.com/utkarshiniarora/x402-bot): developer guide to micropayments with x402 on Solana.
+
+## Related Protocols
+
+Not Solana-specific, but shaping how agents pay each other with x402.
+
+- [google-agentic-commerce/a2a-x402](https://github.com/google-agentic-commerce/a2a-x402): Google's A2A x402 Extension: crypto payments for the Agent-to-Agent (A2A) protocol (spec v0.1, Python library).
+- [solana-foundation/pay-kit](https://github.com/solana-foundation/pay-kit): agent-first stablecoin payments across x402 and MPP over HTTP, MCP and A2A.
 
 ## Related Lists
 
