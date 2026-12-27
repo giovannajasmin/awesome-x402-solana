@@ -139,6 +139,7 @@ A facilitator verifies payments and submits them to Solana. Pick a managed one o
 - [atsp-protocol/x402-conformance](https://github.com/atsp-protocol/x402-conformance): conformance and fault-injection tests (double-credit, early credit, broken settlement).
 - [b-avb/znr402](https://github.com/b-avb/znr402): on-chain firewall against prompt-injection wallet drains for x402 agents on Solana.
 - [cascade-protocol/deadline-validator](https://github.com/cascade-protocol/deadline-validator): reference Solana program for transaction deadline validation.
+- [idioma/txguard](https://github.com/idioma/txguard): pre-sign firewall that simulates Solana transactions and checks SPL and Token-2022 mints (authorities, transfer hooks, permanent delegate) before an agent signs, exposed over MCP, A2A and x402.
 
 ## Guides & Tutorials
 
